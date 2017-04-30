@@ -3,12 +3,8 @@
 ## Variable naming
 
 - All variables should be named using camelCase.
-- Hungarian notation is strictly forbidden ex. btnSelect, boolIsPlaced, etc...
 - Private variables should not include an underscore such as `size_t currentVal_` or `int _prime` this is
 from C style scoping before there were objects to denote private and as such it isn't needed when objects have actual private tags
-- Reference types should be declared as `Marine& m` as opposed to `Marine &m`
-- Pointer types should be declared as `Marine *m` as opposed to `Marine* m`
-- At no pointer should pointers or references be declared as `Marine * m`
 
 ## Braces and Indenting
 

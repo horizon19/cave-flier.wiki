@@ -1,7 +1,7 @@
 # Code Style
 
 ## Variable naming
----
+
 - All variables should be named using camelCase.
 - Hungarian notation is strictly forbidden ex. btnSelect, boolIsPlaced, etc...
 - Private variables should not include an underscore such as `size_t currentVal_` or `int _prime` this is
@@ -11,7 +11,7 @@ from C style scoping before there were objects to denote private and as such it 
 - At no pointer should pointers or references be declared as `Marine * m`
 
 ## Braces and Indenting
----
+
 - space between if and first parentheses
 - space after last parentheses and opening brace
 - brace on the same line as the if
@@ -59,7 +59,7 @@ switch (i) {
 ```
 
 ## Comments
----
+
 - Block style comments with author, date, and description of the function are now required 
 ``` 
     /**

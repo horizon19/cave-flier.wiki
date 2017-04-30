@@ -9,8 +9,8 @@ from C style scoping before there were objects to denote private and as such it 
 ## Braces and Indenting
 
 - space between if and first parentheses
-- space after last parentheses and opening brace
-- brace on the same line as the if
+- new line after last parentheses and opening brace
+- brace on new line as the if
 - same goes for all other flow control
 - else encapsulated by a brace on either side on the same line with spaces either side
 
@@ -18,9 +18,12 @@ from C style scoping before there were objects to denote private and as such it 
 all major IDEs support pressing tab but writing 4 spaces
 
 ```
-if (stuff == otherStuff) {
+if (stuff == otherStuff) 
+{
     doStuff();
-} else {
+} 
+else 
+{
     dont();
 }
 ```
@@ -28,7 +31,8 @@ if (stuff == otherStuff) {
 - the elements inside of for loops must be spaced as follows
 
 ```
-for (int i = 0; i < 10; ++i) {
+for (int i = 0; i < 10; ++i) 
+{
     doStuff();
 }
 ```
@@ -38,7 +42,8 @@ for (int i = 0; i < 10; ++i) {
 - switches must have it stated that a fall through is intentional
 
 ```
-switch (i) {
+switch (i) 
+{
     case 5:
         stuff();
         break;
@@ -94,14 +99,15 @@ switch (i) {
 - switches must have it stated that a fall through is intentional
 
 ````
-    switch(getchar()){
-        case 'x'://for some reason i needed to state here
-            break;
-        case 7:
-            moreStuff();
-            //intentional fall through
-        default:
-            thing();
-            break;
-    }
+switch(getchar())
+{
+    case 'x'://for some reason i needed to state here
+        break;
+    case 7:
+        moreStuff();
+        //intentional fall through
+    default:
+        thing();
+        break;
+}
 ```
